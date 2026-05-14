@@ -1,0 +1,174 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #27282c;
+  font-family: 'Jockey One', sans-serif;
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+/* ── Page layout ─────────────────────────────────── */
+.page {
+  display: flex;
+  min-height: 100vh;
+  max-width: 1440px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* ── Sidebar ─────────────────────────────────────── */
+.sidebar {
+  width: 277px;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.logo-wrap {
+  width: 297px;
+  height: 297px;
+  overflow: hidden;
+}
+
+.logo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  padding-left: 55px;
+  margin-top: 0;
+  gap: 0;
+}
+
+.nav-link {
+  display: block;
+  font-family: 'Jockey One', sans-serif;
+  font-size: 24px;
+  color: #ffffff;
+  text-decoration: none;
+  line-height: 87px;
+}
+
+.nav-link:hover {
+  color: #fdc62e;
+}
+
+/* ── Main content ─────────────────────────────────── */
+.content {
+  flex: 1;
+  padding-top: 46px;
+  padding-right: 20px;
+  position: relative;
+}
+
+/* ── Title ───────────────────────────────────────── */
+.title {
+  font-family: 'Jockey One', sans-serif;
+  font-size: 96px;
+  font-weight: 400;
+  font-style: normal;
+  color: #ffffff;
+  line-height: normal;
+  margin-bottom: 0;
+  width: 1051px;
+  max-width: 100%;
+}
+
+/* ── Intro section ───────────────────────────────── */
+.intro {
+  display: flex;
+  gap: 54px;
+  margin-top: 3px;
+  align-items: flex-start;
+}
+
+.photo-wrap {
+  width: 350px;
+  height: 350px;
+  flex-shrink: 0;
+}
+
+.photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.intro-text-wrap {
+  flex: 1;
+  padding-top: 0;
+}
+
+.intro-text {
+  font-family: 'Jockey One', sans-serif;
+  font-size: 36px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: normal;
+}
+
+.accent {
+  color: #fdc62e;
+}
+
+/* ── Body section ────────────────────────────────── */
+.body-section {
+  display: flex;
+  gap: 32px;
+  margin-top: 48px;
+  align-items: flex-start;
+}
+
+.body-text {
+  font-family: 'Jockey One', sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: normal;
+  width: 841px;
+  max-width: 100%;
+}
+
+.side-images {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex-shrink: 0;
+}
+
+.side-img {
+  width: 280px;
+  display: block;
+  object-fit: cover;
+}
+
+.side-images .side-img:first-child {
+  height: 203px;
+}
+
+.side-images .side-img:last-child {
+  height: 326px;
+}
+
+/* ── Scroll arrow ────────────────────────────────── */
+.arrow-wrap {
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+  width: 841px;
+}
+
+.arrow {
+  width: 38px;
+  height: 38px;
+  display: block;
+}
